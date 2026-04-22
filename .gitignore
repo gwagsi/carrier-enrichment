@@ -1,0 +1,10 @@
+.env
+*.csv
+*.xlsx
+*.json
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+enrich_progress.json
